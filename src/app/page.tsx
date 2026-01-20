@@ -75,7 +75,7 @@ export default async function Home({ searchParams }: { searchParams?: { country?
             <button type="submit" className="sr-only">Change country</button>
           </form>
           <script dangerouslySetInnerHTML={{__html: `
-            document.getElementById('country-select').addEventListener('change', function() {
+            document.getElementById('country-select')?.addEventListener('change', function() {
               this.form.submit();
             });
           `}} />
